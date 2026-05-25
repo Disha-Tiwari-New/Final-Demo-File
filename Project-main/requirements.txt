@@ -1,0 +1,34 @@
+# ── Label Verification System — Python Requirements ──────────────────────────
+# P&G Baddi Plant · Pantene Haircare Line
+# Python 3.9+ recommended
+
+# Core UI
+streamlit>=1.32.0
+
+# Computer Vision
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+
+# OCR (primary — EasyOCR; secondary — Tesseract wrapper)
+easyocr>=1.7.1
+pytesseract>=0.3.10   # faster fallback; requires Tesseract binary installed
+
+# Barcode / 2D Matrix Detection
+pyzbar>=0.1.9
+
+# Folder Watcher
+watchdog>=4.0.0
+
+# Charting for Dashboard
+plotly>=5.18.0
+
+# Excel export
+openpyxl>=3.1.0
+
+# Reporting
+# (csv and json are stdlib — no extra install needed)
+
+# Optional: GPU acceleration for EasyOCR (remove if no CUDA GPU)
+# torch>=2.2.0
+# torchvision>=0.17.0

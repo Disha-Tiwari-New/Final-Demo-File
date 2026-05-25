@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  lvs:
+    build: .
+    container_name: lvs_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./reports:/app/reports
+      - ./sample_data:/app/sample_data
+      - ./config/settings.json:/app/config/settings.json
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

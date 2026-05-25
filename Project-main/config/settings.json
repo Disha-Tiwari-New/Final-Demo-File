@@ -1,0 +1,52 @@
+{
+  "product": {
+    "name": "Pantene Silky Smooth 750ml",
+    "sku": "LBF PTN BADDI Column 750ml BO",
+    "valid_gcas": ["21462926", "21571042"],
+    "illustration_ref": "ILST-00116375.002"
+  },
+  "dimensions": {
+    "width_mm": 83.8,
+    "height_mm": 160.0,
+    "tolerance_mm": 30.0,
+    "bleed_mm": 2.0,
+    "copy_margin_mm": 2.0,
+    "corner_radius_mm": 2.0
+  },
+  "barcode": {
+    "type": "ECC200",
+    "matrix_size": "12x12",
+    "quiet_zone_mm": 6.0,
+    "min_contrast": 0.6
+  },
+  "ocr": {
+    "engine": "easyocr",
+    "languages": ["en"],
+    "min_confidence": 0.3,
+    "required_texts": [
+      "PANTENE",
+      "HAIR SCIENCE",
+      "SILKY SMOOTH",
+      "PRO-V",
+      "VITAMIN E",
+      "SHAMPOO"
+    ]
+  },
+  "alignment": {
+    "max_shift_mm": 3.5,
+    "min_match_points": 4
+  },
+  "artifact": {
+    "pixel_diff_threshold_pct": 15.0,
+    "min_contour_area_px": 100
+  },
+  "reports": {
+    "output_dir": "reports/output",
+    "formats": ["json", "csv"]
+  },
+  "watcher": {
+    "input_dir": "sample_data/input",
+    "processed_dir": "sample_data/processed",
+    "artwork_dir": "sample_data/artwork"
+  }
+}
